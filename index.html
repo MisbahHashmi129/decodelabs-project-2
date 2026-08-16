@@ -1,0 +1,1464 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Food Hub - Fresh, delicious meals delivered straight to your door.">
+
+    <title>Food Hub | Delicious Food, Delivered Fresh</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER / NAVBAR
+    ========================== -->
+
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                Food<span>Hub</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li>
+                    <a href="#home" class="nav-link active">Home</a>
+                </li>
+
+                <li>
+                    <a href="#menu" class="nav-link">Menu</a>
+                </li>
+
+                <li>
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+
+                <li>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+
+            </ul>
+
+            <!-- Mobile Menu -->
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+<!-- =========================
+     HOME / HERO SECTION
+========================= -->
+
+<section id="home" class="hero">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-container">
+
+        <!-- LEFT CONTENT -->
+        <div class="hero-content">
+
+            <div class="hero-badge">
+                🍴 Fresh • Tasty • Delivered
+            </div>
+
+            <h1>
+                Good Food.
+                <span>Good Mood.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover delicious meals made with fresh ingredients,
+                bold flavors, and lots of love. From juicy burgers to
+                delicious desserts, Food Hub brings your favorite food
+                straight to your door.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#menu" class="hero-btn primary-btn">
+                    Explore Menu
+                    <span>→</span>
+                </a>
+
+                <a href="#menu" class="hero-btn secondary-btn">
+                    Order Now
+                </a>
+
+            </div>
+
+            <!-- QUICK STATS -->
+            <div class="hero-stats">
+
+                <div class="hero-stat">
+                    <strong>50+</strong>
+                    <span>Delicious Dishes</span>
+                </div>
+
+                <div class="stat-line"></div>
+
+                <div class="hero-stat">
+                    <strong>20+</strong>
+                    <span>Food Choices</span>
+                </div>
+
+                <div class="stat-line"></div>
+
+                <div class="hero-stat">
+                    <strong>4.9</strong>
+                    <span>Customer Rating</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT FOOD VISUAL -->
+        <div class="hero-visual">
+
+            <div class="hero-circle"></div>
+
+            <div class="food-image-wrapper">
+
+                <img
+                    src="image/food-bg.jpg"
+                    alt="Delicious Food"
+                    class="hero-food-image"
+                >
+
+            </div>
+
+
+            <!-- RATING CARD -->
+            <div class="floating-card rating-card">
+
+                <div class="floating-icon">
+                    ⭐
+                </div>
+
+                <div>
+                    <strong>4.9/5</strong>
+                    <small>Customer Rating</small>
+                </div>
+
+            </div>
+
+
+            <!-- DELIVERY CARD -->
+            <div class="floating-card delivery-card">
+
+                <div class="floating-icon">
+                    🚚
+                </div>
+
+                <div>
+                    <strong>Fast Delivery</strong>
+                    <small>Fresh at your door</small>
+                </div>
+
+            </div>
+
+
+            <!-- SMALL DECORATION -->
+            <div class="hero-dot dot-one"></div>
+            <div class="hero-dot dot-two"></div>
+            <div class="hero-dot dot-three"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- BOTTOM SCROLL INDICATOR -->
+    <a href="#menu" class="scroll-down">
+        <span>Explore More</span>
+        <span class="scroll-arrow">↓</span>
+    </a>
+
+</section>
+
+
+        <!-- =========================
+             MENU SECTION
+        ========================== -->
+
+        <section id="menu" class="menu-section section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        OUR MENU
+                    </span>
+
+                    <h2>
+                        Explore Our <span>Delicious Menu</span>
+                    </h2>
+
+                    <p>
+                        From juicy burgers to traditional desi dishes,
+                        refreshing drinks and sweet desserts —
+                        there is something for everyone.
+                    </p>
+
+                </div>
+
+
+                <!-- CATEGORY FILTER -->
+
+                <div class="category-filter">
+
+                    <button class="category-btn active" data-category="all">
+                        All
+                    </button>
+
+                    <button class="category-btn" data-category="fast-food">
+                        Fast Food
+                    </button>
+
+                    <button class="category-btn" data-category="desi">
+                        Desi
+                    </button>
+
+                    <button class="category-btn" data-category="chinese">
+                        Chinese
+                    </button>
+
+                    <button class="category-btn" data-category="italian">
+                        Italian
+                    </button>
+
+                    <button class="category-btn" data-category="drinks">
+                        Drinks
+                    </button>
+
+                    <button class="category-btn" data-category="desserts">
+                        Desserts
+                    </button>
+
+                </div>
+
+
+                <!-- FOOD ITEMS -->
+
+                <div class="food-container">
+
+
+                    <!-- =========================
+                         FAST FOOD
+                    ========================== -->
+
+                    <article class="food-card" data-category="fast-food">
+
+                        <div class="food-image">
+
+                            <img src="image/burger.jpg"
+                                alt="Classic Burger">
+
+                            <span class="food-badge">
+                                Popular
+                            </span>
+
+                        </div>
+
+                        <div class="food-info">
+
+                            <div class="food-title-row">
+                                <h3>Classic Burger</h3>
+                                <span class="food-price">Rs. 650</span>
+                            </div>
+
+                            <p>
+                                Juicy beef burger with fresh vegetables
+                                and our special signature sauce.
+                            </p>
+
+                            <button class="order-btn"
+                                data-name="Classic Burger"
+                                data-price="650">
+
+                                Order Now
+                                <span>→</span>
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="food-card" data-category="fast-food">
+
+                        <div class="food-image">
+
+                            <img src="image/zinger.jpg"
+                                alt="Zinger Burger">
+
+                            <span class="food-badge">
+                                Bestseller
+                            </span>
+
+                        </div>
+
+                        <div class="food-info">
+
+                            <div class="food-title-row">
+                                <h3>Zinger Burger</h3>
+                                <span class="food-price">Rs. 750</span>
+                            </div>
+
+                            <p>
+                                Crispy chicken fillet with lettuce,
+                                cheese and creamy special sauce.
+                            </p>
+
+                            <button class="order-btn"
+                                data-name="Zinger Burger"
+                                data-price="750">
+
+                                Order Now
+                                <span>→</span>
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="food-card" data-category="fast-food">
+
+                        <div class="food-image">
+
+                            <img src="image/fries.jpg"
+                                alt="Loaded Fries">
+
+                        </div>
+
+                        <div class="food-info">
+
+                            <div class="food-title-row">
+                                <h3>Loaded Fries</h3>
+                                <span class="food-price">Rs. 450</span>
+                            </div>
+
+                            <p>
+                                Crispy golden fries loaded with cheese,
+                                sauces and flavorful toppings.
+                            </p>
+
+                            <button class="order-btn"
+                                data-name="Loaded Fries"
+                                data-price="450">
+
+                                Order Now
+                                <span>→</span>
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- =========================
+                         DESI
+                    ========================== -->
+
+                    <article class="food-card" data-category="desi">
+
+                        <div class="food-image">
+
+                            <img src="image/biryani.jpg"
+                                alt="Chicken Biryani">
+
+                            <span class="food-badge">
+                                Favorite
+                            </span>
+
+                        </div>
+
+                        <div class="food-info">
+
+                            <div class="food-title-row">
+                                <h3>Chicken Biryani</h3>
+                                <span class="food-price">Rs. 450</span>
+                            </div>
+
+                            <p>
+                                Aromatic basmati rice cooked with tender
+                                chicken and traditional spices.
+                            </p>
+
+                            <button class="order-btn"
+                                data-name="Chicken Biryani"
+                                data-price="450">
+
+                                Order Now
+                                <span>→</span>
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="food-card" data-category="desi">
+
+                        <div class="food-image">
+
+                            <img src="image/karahi.jpg"
+                                alt="Chicken Karahi">
+
+                        </div>
+
+                        <div class="food-info">
+
+                            <div class="food-title-row">
+                                <h3>Chicken Karahi</h3>
+                                <span class="food-price">Rs. 1200</span>
+                            </div>
+
+                            <p>
+                                Traditional chicken karahi cooked with
+                                tomatoes, herbs and aromatic spices.
+                            </p>
+
+                            <button class="order-btn"
+                                data-name="Chicken Karahi"
+                                data-price="1200">
+
+                                Order Now
+                                <span>→</span>
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="food-card" data-category="desi">
+
+                        <div class="food-image">
+
+                            <img src="image/nihari.jpg"
+                                alt="Beef Nihari">
+
+                        </div>
+
+                        <div class="food-info">
+
+                            <div class="food-title-row">
+                                <h3>Beef Nihari</h3>
+                                <span class="food-price">Rs. 600</span>
+                            </div>
+
+                            <p>
+                                Slow-cooked beef curry served with
+                                traditional spices and fresh naan.
+                            </p>
+
+                            <button class="order-btn"
+                                data-name="Beef Nihari"
+                                data-price="600">
+
+                                Order Now
+                                <span>→</span>
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- =========================
+                         CHINESE
+                    ========================== -->
+
+                    <article class="food-card" data-category="chinese">
+
+                        <div class="food-image">
+
+                            <img src="image/chowmein.jpg"
+                                alt="Chicken Chow Mein">
+
+                        </div>
+
+                        <div class="food-info">
+
+                            <div class="food-title-row">
+                                <h3>Chicken Chow Mein</h3>
+                                <span class="food-price">Rs. 650</span>
+                            </div>
+
+                            <p>
+                                Stir-fried noodles with chicken,
+                                vegetables and flavorful sauces.
+                            </p>
+
+                            <button class="order-btn"
+                                data-name="Chicken Chow Mein"
+                                data-price="650">
+
+                                Order Now
+                                <span>→</span>
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="food-card" data-category="chinese">
+
+                        <div class="food-image">
+
+                            <img src="image/manchurian.jpg"
+                                alt="Chicken Manchurian">
+
+                            <span class="food-badge">
+                                Popular
+                            </span>
+
+                        </div>
+
+                        <div class="food-info">
+
+                            <div class="food-title-row">
+                                <h3>Chicken Manchurian</h3>
+                                <span class="food-price">Rs. 750</span>
+                            </div>
+
+                            <p>
+                                Crispy chicken pieces served with
+                                a rich sweet and spicy sauce.
+                            </p>
+
+                            <button class="order-btn"
+                                data-name="Chicken Manchurian"
+                                data-price="750">
+
+                                Order Now
+                                <span>→</span>
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="food-card" data-category="chinese">
+
+                        <div class="food-image">
+
+                            <img src="image/fried-rice.jpg"
+                                alt="Chicken Fried Rice">
+
+                        </div>
+
+                        <div class="food-info">
+
+                            <div class="food-title-row">
+                                <h3>Chicken Fried Rice</h3>
+                                <span class="food-price">Rs. 600</span>
+                            </div>
+
+                            <p>
+                                Fragrant fried rice tossed with chicken,
+                                vegetables and Chinese seasonings.
+                            </p>
+
+                            <button class="order-btn"
+                                data-name="Chicken Fried Rice"
+                                data-price="600">
+
+                                Order Now
+                                <span>→</span>
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- =========================
+                         ITALIAN
+                    ========================== -->
+
+                    <article class="food-card" data-category="italian">
+
+                        <div class="food-image">
+
+                            <img src="image/pizza.jpg"
+                                alt="Cheese Pizza">
+
+                            <span class="food-badge">
+                                Bestseller
+                            </span>
+
+                        </div>
+
+                        <div class="food-info">
+
+                            <div class="food-title-row">
+                                <h3>Cheese Pizza</h3>
+                                <span class="food-price">Rs. 900</span>
+                            </div>
+
+                            <p>
+                                Freshly baked pizza topped with melted
+                                cheese and delicious toppings.
+                            </p>
+
+                            <button class="order-btn"
+                                data-name="Cheese Pizza"
+                                data-price="900">
+
+                                Order Now
+                                <span>→</span>
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="food-card" data-category="italian">
+
+                        <div class="food-image">
+
+                            <img src="image/pasta.jpg"
+                                alt="Creamy Pasta">
+
+                            <span class="food-badge">
+                                Chef's Choice
+                            </span>
+
+                        </div>
+
+                        <div class="food-info">
+
+                            <div class="food-title-row">
+                                <h3>Creamy Pasta</h3>
+                                <span class="food-price">Rs. 750</span>
+                            </div>
+
+                            <p>
+                                Creamy pasta prepared with fresh herbs
+                                and delicious ingredients.
+                            </p>
+
+                            <button class="order-btn"
+                                data-name="Creamy Pasta"
+                                data-price="750">
+
+                                Order Now
+                                <span>→</span>
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="food-card" data-category="italian">
+
+                        <div class="food-image">
+
+                            <img src="image/alfredo.jpg"
+                                alt="Chicken Alfredo Pasta">
+
+                        </div>
+
+                        <div class="food-info">
+
+                            <div class="food-title-row">
+                                <h3>Chicken Alfredo</h3>
+                                <span class="food-price">Rs. 850</span>
+                            </div>
+
+                            <p>
+                                Creamy Alfredo pasta with tender chicken
+                                and Parmesan-style cheese.
+                            </p>
+
+                            <button class="order-btn"
+                                data-name="Chicken Alfredo"
+                                data-price="850">
+
+                                Order Now
+                                <span>→</span>
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- =========================
+                         DRINKS
+                    ========================== -->
+
+                    <article class="food-card" data-category="drinks">
+
+                        <div class="food-image">
+
+                            <img src="image/lime.jpg"
+                                alt="Fresh Lime">
+
+                        </div>
+
+                        <div class="food-info">
+
+                            <div class="food-title-row">
+                                <h3>Fresh Lime</h3>
+                                <span class="food-price">Rs. 250</span>
+                            </div>
+
+                            <p>
+                                Refreshing fresh lime drink served
+                                chilled for a perfect refreshment.
+                            </p>
+
+                            <button class="order-btn"
+                                data-name="Fresh Lime"
+                                data-price="250">
+
+                                Order Now
+                                <span>→</span>
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="food-card" data-category="drinks">
+
+                        <div class="food-image">
+
+                            <img src="image/mint.jpg"
+                                alt="Mint Margarita">
+
+                        </div>
+
+                        <div class="food-info">
+
+                            <div class="food-title-row">
+                                <h3>Mint Margarita</h3>
+                                <span class="food-price">Rs. 300</span>
+                            </div>
+
+                            <p>
+                                Cool mint, lime and refreshing flavors
+                                blended into a chilled drink.
+                            </p>
+
+                            <button class="order-btn"
+                                data-name="Mint Margarita"
+                                data-price="300">
+
+                                Order Now
+                                <span>→</span>
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="food-card" data-category="drinks">
+
+                        <div class="food-image">
+
+                            <img src="image/shake.jpg"
+                                alt="Chocolate Shake">
+
+                        </div>
+
+                        <div class="food-info">
+
+                            <div class="food-title-row">
+                                <h3>Chocolate Shake</h3>
+                                <span class="food-price">Rs. 400</span>
+                            </div>
+
+                            <p>
+                                Rich and creamy chocolate shake
+                                blended to perfection.
+                            </p>
+
+                            <button class="order-btn"
+                                data-name="Chocolate Shake"
+                                data-price="400">
+
+                                Order Now
+                                <span>→</span>
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- =========================
+                         DESSERTS
+                    ========================== -->
+
+                    <article class="food-card" data-category="desserts">
+
+                        <div class="food-image">
+
+                            <img src="image/cookies.jpg"
+                                alt="Chocolate Chip Cookies">
+
+                            <span class="food-badge">
+                                Sweet Pick
+                            </span>
+
+                        </div>
+
+                        <div class="food-info">
+
+                            <div class="food-title-row">
+                                <h3>Chocolate Cookies</h3>
+                                <span class="food-price">Rs. 350</span>
+                            </div>
+
+                            <p>
+                                Soft-baked chocolate chip cookies
+                                with a delicious homemade taste.
+                            </p>
+
+                            <button class="order-btn"
+                                data-name="Chocolate Cookies"
+                                data-price="350">
+
+                                Order Now
+                                <span>→</span>
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="food-card" data-category="desserts">
+
+                        <div class="food-image">
+
+                            <img src="image/brownie.jpg"
+                                alt="Fudge Brownie">
+
+                        </div>
+
+                        <div class="food-info">
+
+                            <div class="food-title-row">
+                                <h3>Fudge Brownie</h3>
+                                <span class="food-price">Rs. 450</span>
+                            </div>
+
+                            <p>
+                                Rich, soft and chocolatey fudge brownie
+                                made for every sweet tooth.
+                            </p>
+
+                            <button class="order-btn"
+                                data-name="Fudge Brownie"
+                                data-price="450">
+
+                                Order Now
+                                <span>→</span>
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="food-card" data-category="desserts">
+
+                        <div class="food-image">
+
+                            <img src="image/cake.jpg"
+                                alt="Chocolate Cake">
+
+                        </div>
+
+                        <div class="food-info">
+
+                            <div class="food-title-row">
+                                <h3>Chocolate Cake</h3>
+                                <span class="food-price">Rs. 550</span>
+                            </div>
+
+                            <p>
+                                Moist chocolate cake layered with
+                                smooth and creamy chocolate frosting.
+                            </p>
+
+                            <button class="order-btn"
+                                data-name="Chocolate Cake"
+                                data-price="550">
+
+                                Order Now
+                                <span>→</span>
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="food-card" data-category="desserts">
+
+                        <div class="food-image">
+
+                            <img src="image/cupcake.jpg"
+                                alt="Chocolate Cupcake">
+
+                        </div>
+
+                        <div class="food-info">
+
+                            <div class="food-title-row">
+                                <h3>Chocolate Cupcake</h3>
+                                <span class="food-price">Rs. 300</span>
+                            </div>
+
+                            <p>
+                                Soft chocolate cupcake topped with
+                                creamy frosting and chocolate drizzle.
+                            </p>
+
+                            <button class="order-btn"
+                                data-name="Chocolate Cupcake"
+                                data-price="300">
+
+                                Order Now
+                                <span>→</span>
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             WHY CHOOSE US
+        ========================== -->
+
+        <section class="features-section">
+
+            <div class="container">
+
+                <div class="section-heading light-heading">
+
+                    <span class="section-label">
+                        WHY FOOD HUB
+                    </span>
+
+                    <h2>
+                        Good Food, <span>Good Mood</span>
+                    </h2>
+
+                    <p>
+                        We make every meal special with fresh ingredients,
+                        careful preparation and reliable service.
+                    </p>
+
+                </div>
+
+
+                <div class="features-grid">
+
+                    <div class="feature-item">
+
+                        <div class="feature-icon">
+                            🍴
+                        </div>
+
+                        <h3>
+                            Fresh Ingredients
+                        </h3>
+
+                        <p>
+                            We use quality ingredients to prepare
+                            delicious meals every day.
+                        </p>
+
+                    </div>
+
+
+                    <div class="feature-item">
+
+                        <div class="feature-icon">
+                            🚚
+                        </div>
+
+                        <h3>
+                            Fast Delivery
+                        </h3>
+
+                        <p>
+                            Enjoy your favorite food delivered
+                            conveniently to your doorstep.
+                        </p>
+
+                    </div>
+
+
+                    <div class="feature-item">
+
+                        <div class="feature-icon">
+                            ⭐
+                        </div>
+
+                        <h3>
+                            Quality Food
+                        </h3>
+
+                        <p>
+                            Every meal is prepared with attention
+                            to taste, freshness and quality.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             ABOUT
+        ========================== -->
+
+        <section id="about" class="about-section section">
+
+            <div class="container about-container">
+
+                <div class="about-image">
+
+                    <img src="image/food-bg.jpg"
+                        alt="Fresh food prepared at Food Hub">
+
+                    <div class="experience-card">
+
+                        <strong>100%</strong>
+
+                        <span>
+                            Fresh & Delicious
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="about-content">
+
+                    <span class="section-label">
+                        ABOUT FOOD HUB
+                    </span>
+
+                    <h2>
+                        Bringing Good Food
+                        <span>Closer to You</span>
+                    </h2>
+
+                    <p>
+                        Food Hub is a simple food ordering website created
+                        to provide customers with delicious meals in a
+                        convenient way.
+                    </p>
+
+                    <p>
+                        We believe that good food should be fresh, tasty,
+                        and easily accessible to everyone.
+                    </p>
+
+
+                    <div class="about-points">
+
+                        <div class="about-point">
+                            <span>✓</span>
+                            <p>Freshly prepared meals</p>
+                        </div>
+
+                        <div class="about-point">
+                            <span>✓</span>
+                            <p>Quality ingredients</p>
+                        </div>
+
+                        <div class="about-point">
+                            <span>✓</span>
+                            <p>Convenient food delivery</p>
+                        </div>
+
+                    </div>
+
+
+                    <a href="#contact" class="btn btn-primary">
+                        Get In Touch
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CTA
+        ========================== -->
+
+        <section class="cta-section">
+
+            <div class="container cta-container">
+
+                <div>
+
+                    <span class="section-label">
+                        READY TO EAT?
+                    </span>
+
+                    <h2>
+                        Your Favorite Meal
+                        <span>Is Waiting</span>
+                    </h2>
+
+                </div>
+
+                <a href="#menu" class="btn btn-light">
+                    View Our Menu
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CONTACT
+        ========================== -->
+
+        <section id="contact" class="contact-section section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        GET IN TOUCH
+                    </span>
+
+                    <h2>
+                        We'd Love to
+                        <span>Hear From You</span>
+                    </h2>
+
+                    <p>
+                        Have a question? Contact Food Hub and
+                        we will be happy to help.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-grid">
+
+                    <div class="contact-card">
+
+                        <div class="contact-icon">
+                            ✉
+                        </div>
+
+                        <h3>Email</h3>
+
+                        <p>
+                            foodhub@example.com
+                        </p>
+
+                    </div>
+
+
+                    <div class="contact-card">
+
+                        <div class="contact-icon">
+                            ☎
+                        </div>
+
+                        <h3>Phone</h3>
+
+                        <p>
+                            +92 300 1234567
+                        </p>
+
+                    </div>
+
+
+                    <div class="contact-card">
+
+                        <div class="contact-icon">
+                            📍
+                        </div>
+
+                        <h3>Location</h3>
+
+                        <p>
+                            Karachi, Pakistan
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo">
+                    Food<span>Hub</span>
+                </a>
+
+                <p>
+                    Delicious food, prepared fresh
+                    and delivered with care.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Contact</h3>
+
+                <p>foodhub@example.com</p>
+                <p>+92 300 1234567</p>
+                <p>Karachi, Pakistan</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Food Hub. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         ORDER MODAL
+    ========================== -->
+
+    <div class="modal-overlay" id="orderModal">
+
+        <div class="order-modal">
+
+            <button
+                class="modal-close"
+                id="modalClose"
+                aria-label="Close order window">
+
+                &times;
+
+            </button>
+
+
+            <div class="modal-icon">
+                🍽️
+            </div>
+
+            <span class="modal-label">
+                YOUR ORDER
+            </span>
+
+            <h2 id="modalItemName">
+                Classic Burger
+            </h2>
+
+            <p class="modal-price">
+                Rs. <span id="modalItemPrice">650</span>
+            </p>
+
+
+            <!-- Quantity -->
+
+            <div class="quantity-box">
+
+                <span>
+                    Quantity
+                </span>
+
+                <div class="quantity-controls">
+
+                    <button id="decreaseQty">
+                        −
+                    </button>
+
+                    <span id="quantity">
+                        1
+                    </span>
+
+                    <button id="increaseQty">
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Total -->
+
+            <div class="order-total">
+
+                <span>
+                    Total
+                </span>
+
+                <strong>
+                    Rs. <span id="totalPrice">650</span>
+                </strong>
+
+            </div>
+
+
+            <button
+                class="place-order-btn"
+                id="placeOrder">
+
+                Place Order
+
+            </button>
+
+
+            <p class="order-note">
+                This is a front-end order demo.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         SUCCESS MESSAGE
+    ========================== -->
+
+    <div class="toast" id="toast">
+
+        <span class="toast-icon">
+            ✓
+        </span>
+
+        <div>
+            <strong>
+                Order Confirmed!
+            </strong>
+
+            <p>
+                Your order has been placed successfully.
+            </p>
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
